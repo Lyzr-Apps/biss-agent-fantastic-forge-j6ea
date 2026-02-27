@@ -1,0 +1,48 @@
+{
+  "agent_name": "COO Strategist Agent",
+  "agent_id": "69a13f8a4e0495b1eb150042",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "strategy_overview": {
+      "title": "string",
+      "summary": "string",
+      "expected_recovery_value": "string"
+    },
+    "discount_tiers": [
+      {
+        "tier_name": "string",
+        "discount_percentage": "string",
+        "applicable_segment": "string",
+        "conditions": "string"
+      }
+    ],
+    "roadmap": [
+      {
+        "quarter": "string",
+        "milestone": "string",
+        "actions": "string",
+        "expected_outcome": "string"
+      }
+    ],
+    "email_drafts": [
+      {
+        "client_name": "string",
+        "client_email": "string",
+        "subject": "string",
+        "body": "string",
+        "offer_terms": "string",
+        "discount_percentage": "string"
+      }
+    ],
+    "campaign_plans": [
+      {
+        "segment": "string",
+        "approach": "string",
+        "timeline": "string",
+        "channels": "string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Input (CSV + Goal)", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Mission Control Manager", "nodeCategory": "agent", "agent_id": "69a13fc7e7aca51c7504829c"},
+    {"id": "analyst_agent", "type": "Agent", "label": "Analyst Agent", "nodeCategory": "agent", "agent_id": "69a13f89014fb1cbea3a9a24"},
+    {"id": "coo_strategist_agent", "type": "Agent", "label": "COO Strategist Agent", "nodeCategory": "agent", "agent_id": "69a13f8a4e0495b1eb150042"},
+    {"id": "critic_agent", "type": "Agent", "label": "Critic Agent", "nodeCategory": "agent", "agent_id": "69a13f9f9269691e8654869f"},
+    {"id": "email_agent", "type": "Agent", "label": "Email Delivery Agent", "nodeCategory": "agent", "agent_id": "69a13f8b30b61d72bfe62a69"},
+    {"id": "output_node", "type": "Output", "label": "Mission Report Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "analyst_agent"},
+    {"source": "manager_agent", "target": "coo_strategist_agent"},
+    {"source": "manager_agent", "target": "critic_agent"},
+    {"source": "manager_agent", "target": "email_agent"},
+    {"source": "manager_agent", "target": "output_node"}
+  ]
+}

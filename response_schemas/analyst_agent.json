@@ -1,0 +1,44 @@
+{
+  "agent_name": "Analyst Agent",
+  "agent_id": "69a13f89014fb1cbea3a9a24",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "revenue_leak_summary": {
+      "total_value": "string",
+      "churned_client_count": "number",
+      "analysis_period": "string"
+    },
+    "churned_clients": [
+      {
+        "client_name": "string",
+        "email": "string",
+        "last_order_date": "string",
+        "total_historical_spend": "string",
+        "priority": "string",
+        "days_since_last_order": "number"
+      }
+    ],
+    "spending_patterns": [
+      {
+        "pattern_name": "string",
+        "description": "string",
+        "impact": "string"
+      }
+    ],
+    "top_revenue_leaks": [
+      {
+        "client_name": "string",
+        "email": "string",
+        "leak_value": "string",
+        "reason": "string"
+      }
+    ],
+    "segments": {
+      "high_priority_count": "number",
+      "medium_priority_count": "number",
+      "low_priority_count": "number"
+    }
+  }
+}

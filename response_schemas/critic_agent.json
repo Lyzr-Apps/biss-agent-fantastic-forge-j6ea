@@ -1,0 +1,45 @@
+{
+  "agent_name": "Critic Agent",
+  "agent_id": "69a13f9f9269691e8654869f",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "overall_risk_score": {
+      "score": "string",
+      "level": "string",
+      "summary": "string"
+    },
+    "deal_validations": [
+      {
+        "client_name": "string",
+        "proposed_discount": "string",
+        "margin_impact": "string",
+        "risk_level": "string",
+        "status": "string",
+        "recommendation": "string"
+      }
+    ],
+    "rejected_strategies": [
+      {
+        "strategy_name": "string",
+        "reason": "string",
+        "alternative": "string"
+      }
+    ],
+    "approved_strategies": [
+      {
+        "strategy_name": "string",
+        "margin_preserved": "string",
+        "notes": "string"
+      }
+    ],
+    "risk_flags": [
+      {
+        "flag_type": "string",
+        "description": "string",
+        "severity": "string"
+      }
+    ]
+  }
+}

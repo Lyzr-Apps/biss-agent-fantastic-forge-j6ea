@@ -1,0 +1,48 @@
+{
+  "agents": {
+    "mission_control_manager": {
+      "agent_id": "69a13fc7e7aca51c7504829c",
+      "type": "manager",
+      "name": "Mission Control Manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": ["69a13f89014fb1cbea3a9a24", "69a13f8a4e0495b1eb150042", "69a13f9f9269691e8654869f"]
+    },
+    "analyst_agent": {
+      "agent_id": "69a13f89014fb1cbea3a9a24",
+      "type": "sub-agent",
+      "name": "Analyst Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "coo_strategist_agent": {
+      "agent_id": "69a13f8a4e0495b1eb150042",
+      "type": "sub-agent",
+      "name": "COO Strategist Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "critic_agent": {
+      "agent_id": "69a13f9f9269691e8654869f",
+      "type": "sub-agent",
+      "name": "Critic Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "email_delivery_agent": {
+      "agent_id": "69a13f8b30b61d72bfe62a69",
+      "type": "independent",
+      "name": "Email Delivery Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tool_configs": [
+        {
+          "tool_name": "gmail",
+          "tool_source": "composio",
+          "action_names": ["GMAIL_SEND_EMAIL"],
+          "persist_auth": true
+        }
+      ]
+    }
+  }
+}
